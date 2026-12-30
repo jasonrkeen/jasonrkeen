@@ -23,6 +23,12 @@ The projects below demonstrate how I organize evidence, make assumptions explici
 - **[Executive Protection Risk Intelligence Model](https://github.com/jasonrkeen/executive-protection-risk-intelligence-model)** — Public-data operating-environment screening and exposure assumptions; not a tactical protection plan.
 - **[U.S. Middle East Strategic Withdrawal Model](https://github.com/jasonrkeen/us-middle-east-strategic-withdrawal-model)** — Counterfactual regional responses and economic transmission; historical calibration remains diagnostic where promotion criteria have not been met.
 
+## Game Development
+
+[![Jason Keen — Independent Game Developer](./Jason_Keen_Developer_Banner.png)](https://jasonrkeen.itch.io/)
+
+Independent game development and human-directed, AI-assisted software development. Play [Raise a Mars Rover](https://jasonrkeen.itch.io/raise-a-mars-rover), a free browser-based adventure, and follow future releases on my [itch.io developer portfolio](https://jasonrkeen.itch.io/).
+
 ## How I work
 
 - Separate observations, assumptions, proxies, and synthetic examples.
