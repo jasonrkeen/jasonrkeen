@@ -23,7 +23,7 @@ My research interests include sanctions and ownership analysis, economic securit
 
 ## Selected published writing
 
-- [Moving the Bottleneck: Tracking Adaptive Dependency Shifts in Maritime Energy Security](https://www.ssi-policy.org/strategic-frontiers) — *Strategic Frontiers*, Strategic Security Initiative, December 18, 2026, Issue 1, pp. 113–117. Introduces a structured method for tracking changing infrastructure dependencies during disruptions.
+- [Moving the Bottleneck: Tracking Adaptive Dependency Shifts in Maritime Energy Security](https://www.ssi-policy.org/strategic-frontiers) — *Strategic Frontiers*, Strategic Security Initiative, December 18, 2026, Issue 1, pp. 119–123. Introduces a structured method for tracking changing infrastructure dependencies during disruptions.
 - [Beyond Being Right: How to Review Whether Intelligence Actually Helped a Decision](https://sparxintel.com/publications/beyond-being-right-how-to-review-whether-intelligence-helped) — *Sparx Intelligence*, October 28, 2026. Proposes a retrospective framework for evaluating intelligence contribution and decision value.
 - [Hormuz Is Open on Someone Else's Terms](https://theredzone-newsletter.beehiiv.com/p/hormuz-is-open-on-someone-else-s-terms) — *The Red Zone*, September 10, 2026. Examines maritime access constraints and commercial risk.
 - [Can You Backtest Intelligence? A Practical Framework for Evaluating Analytic Judgments](https://sparxintel.com/publications/can-you-backtest-intelligence-a-practical-framework-for) — *Sparx Intelligence*, August 24, 2026.
